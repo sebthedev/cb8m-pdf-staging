@@ -1,0 +1,849 @@
+%PDF-1.5
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F1-0 18 0 R
+/F2 19 0 R
+/F3 11 0 R
+/F3-0 20 0 R
+/F4 8 0 R
+/F8 14 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+/ExtGState <<
+/gRLs0 <<
+/ca 0.055
+>>
+/gRLs1 <<
+/CA 0.92
+>>
+>>
+>>
+/MediaBox [ 0 0 612 792 ]
+/Contents 17 0 R
+/Group <<
+/Type /Group
+/S /Transparency
+/CS /DeviceRGB
+>>
+/Tabs /S
+/Parent 2 0 R
+/CropBox [ 0 0 612 792 ]
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/Name /F1
+/BaseFont /Arial
+/Encoding /WinAnsiEncoding
+/FontDescriptor 6 0 R
+/FirstChar 32
+/LastChar 120
+/Widths 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /FontDescriptor
+/FontName /Arial
+/Flags 32
+/ItalicAngle 0
+/Ascent 905
+/Descent -210
+/CapHeight 728
+/AvgWidth 441
+/MaxWidth 2665
+/FontWeight 400
+/XHeight 250
+/Leading 33
+/StemV 44
+/FontBBox [ -665 -210 2000 728 ]
+>>
+endobj
+7 0 obj
+[ 278 0 0 0 0 0 0 0 333 333 0 0 0 333 0 0 556 556 556 556 556 556 556 556 556 556 0 0 0 0 0 0 0 0 0 722 722 667 611 0 0 0 0 0 0 833 0 0 0 0 0 0 0 0 0 944 0 0 0 0 0 0 0 0 0 556 556 500 0 556 0 556 556 222 0 0 222 833 556 0 0 0 333 500 278 0 0 0 500 ]
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/Name /F4
+/BaseFont /Times#20New#20Roman,Bold
+/Encoding /WinAnsiEncoding
+/FontDescriptor 9 0 R
+/FirstChar 32
+/LastChar 233
+/Widths 10 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /FontDescriptor
+/FontName /Times#20New#20Roman,Bold
+/Flags 32
+/ItalicAngle 0
+/Ascent 891
+/Descent -216
+/CapHeight 677
+/AvgWidth 427
+/MaxWidth 2558
+/FontWeight 700
+/XHeight 250
+/Leading 42
+/StemV 42
+/FontBBox [ -558 -216 2000 677 ]
+>>
+endobj
+10 0 obj
+[ 250 0 0 500 0 0 833 278 333 333 0 0 250 333 250 278 500 500 500 500 500 500 500 500 500 500 333 333 0 0 0 0 0 722 667 722 722 667 611 778 778 389 500 778 667 944 722 778 611 0 722 556 667 722 722 1000 0 722 667 0 0 0 0 0 0 500 556 444 556 444 333 500 556 278 333 556 278 833 556 500 556 556 444 389 333 556 500 722 500 500 444 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 444 ]
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/Name /F3
+/BaseFont /Times#20New#20Roman
+/Encoding /WinAnsiEncoding
+/FontDescriptor 12 0 R
+/FirstChar 32
+/LastChar 233
+/Widths 13 0 R
+>>
+endobj
+12 0 obj
+<<
+/Type /FontDescriptor
+/FontName /Times#20New#20Roman
+/Flags 32
+/ItalicAngle 0
+/Ascent 891
+/Descent -216
+/CapHeight 693
+/AvgWidth 401
+/MaxWidth 2614
+/FontWeight 400
+/XHeight 250
+/Leading 42
+/StemV 40
+/FontBBox [ -568 -216 2046 693 ]
+>>
+endobj
+13 0 obj
+[ 250 0 408 0 0 0 778 180 333 333 0 0 250 333 250 278 500 500 500 500 500 500 500 500 500 500 278 278 0 0 0 0 0 722 667 667 722 611 556 722 722 333 389 722 611 889 722 722 556 722 667 556 611 722 722 944 0 722 611 333 0 333 0 0 0 444 500 444 500 444 333 500 500 278 278 500 278 778 500 500 500 500 333 389 278 500 500 722 500 500 444 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 444 0 444 ]
+endobj
+14 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/Name /F8
+/BaseFont /Times#20New#20Roman,Italic
+/Encoding /WinAnsiEncoding
+/FontDescriptor 15 0 R
+/FirstChar 32
+/LastChar 122
+/Widths 16 0 R
+>>
+endobj
+15 0 obj
+<<
+/Type /FontDescriptor
+/FontName /Times#20New#20Roman,Italic
+/Flags 32
+/ItalicAngle -16.4
+/Ascent 891
+/Descent -216
+/CapHeight 694
+/AvgWidth 402
+/MaxWidth 1831
+/FontWeight 400
+/XHeight 250
+/Leading 42
+/StemV 40
+/FontBBox [ -498 -216 1333 694 ]
+>>
+endobj
+16 0 obj
+[ 250 0 0 0 0 0 0 0 0 0 0 0 250 0 250 0 0 0 0 0 0 500 0 0 0 0 0 0 0 0 0 0 0 611 0 0 722 0 611 0 722 0 444 0 0 833 0 0 0 0 611 500 0 0 0 0 0 0 0 0 0 0 0 0 0 500 0 444 0 444 0 500 500 278 0 444 278 0 500 500 500 0 389 389 278 500 0 667 444 444 389 ]
+endobj
+17 0 obj
+[ 21 0 R 22 0 R ]
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Length 10829
+>>
+stream
+q
+/Artifact <</Attached [/Top]/Type/Pagination>> BDC BT
+/F1 12 Tf
+1 0 0 1 54 744.96 Tm
+0 g
+0 G
+[( )] TJ
+ET
+ EMC /Artifact <</Attached [/Bottom]/Type/Pagination>> BDC BT
+1 0 0 1 54 38.664 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 263.45 38.664 Tm
+ 0.048 Tc[(10)] TJ
+ET
+BT
+1 0 0 1 276.79 38.664 Tm
+ 0 Tc[( )] TJ
+ET
+ EMC  /P <</MCID 0>> BDC BT
+/F4 11.04 Tf
+1 0 0 1 54 732.24 Tm
+[(T)4(H)-4(E)4(R)5(E)4(FORE)6( B)-6(E)4( )11(IT R)6(E)4(SOLV)6(E)4(D)5( )] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 220.97 732.24 Tm
+[(t)-4(ha)9(t)-4( t)-4(h)11(i)-4(s )9(app)9(l)-4(i)-4(c)9(at)5(i)-4(on i)6(s a)-3(p)11(pr)-3(ov)11(ed a)-2(s)9( pr)7(es)-3(en)9(t)-4(e)9(d.  )] TJ
+ET
+BT
+1 0 0 1 426.7 732.24 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 1>> BDC BT
+/F4 11.04 Tf
+1 0 0 1 54 719.4 Tm
+[(Manhat)9(t)-3(an C)6(o)11(m)-3(m)-3(un)14(i)-4(t)] TJ
+ET
+BT
+1 0 0 1 160.22 719.4 Tm
+[(y)11( B)4(oard 8 adop)14(t)-3(ed )11(t)-3(hi)8(s r)-3(e)9(co)9(m)-3(m)7(endat)9(i)-4(on )13(w)-5(hi)8(ch )11(w)-5(as u)10(nan)3(i)-4(m)7(ousl)6(y app)3(rov)9(ed.)] TJ
+ET
+BT
+1 0 0 1 513.48 719.4 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 2>> BDC BT
+/F3 11.04 Tf
+1 0 0 1 54 706.9 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 3>> BDC BT
+/F4 11.04 Tf
+1 0 0 1 54 694.3 Tm
+[(R)5(e:)-5( 1111 )11(Park A)7(venu)13(e \()-5(b)13(et)5(w)-5(ee)-2(n 8)13(9t)-3(h an)3(d )13(90t)-3(h S)14(t)-3(re)8(et)-5(s)9(\))-3( )] TJ
+ET
+BT
+1 0 0 1 313.63 694.3 Tm
+[(-)] TJ
+ET
+BT
+1 0 0 1 317.35 694.3 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 319.99 694.3 Tm
+[(P)-8(a)11(rk A)5(venue )11(H)6(i)-4(st)5(or)9(i)6(c Dis)7(t)-3(ri)5(ct)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 460.3 694.3 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 463.06 694.3 Tm
+[(-)] TJ
+ET
+BT
+1 0 0 1 466.54 694.3 Tm
+[( )] TJ
+ET
+BT
+/F8 11.04 Tf
+1 0 0 1 469.3 694.3 Tm
+[(M)-3(egan R)12(i)-4(spo)9(l)6(i)-4(, )] TJ
+ET
+BT
+1 0 0 1 54 681.58 Tm
+[(arc)-3(hi)6(t)-4(e)9(ct)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 93.264 681.58 Tm
+[(.)] TJ
+ET
+BT
+1 0 0 1 96.024 681.58 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 98.784 681.58 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 101.54 681.58 Tm
+[(A)5(p)11(pl)6(i)-4(ca)8(t)-4(i)-4(o)11(n i)6(s f)-5(o)11(r)-3( a win)9(dow)5( r)-3(e)9(pl)-4(a)9(ce)-2(m)17(ent)-5( m)17(as)-3(t)-4(e)9(r)-3( pl)6(an.)] TJ
+ET
+BT
+1 0 0 1 337.87 681.58 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 4>> BDC BT
+/F4 11.04 Tf
+1 0 0 1 54 668.98 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 668.98 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 668.98 Tm
+[(1111 Pa)11(r)-3(k)11( )] TJ
+ET
+BT
+1 0 0 1 160.7 668.98 Tm
+[(A)5(venue)-2( )11(i)-4(s a)-3( )11(col)5(oni)6(al)] TJ
+ET
+BT
+1 0 0 1 250.97 668.98 Tm
+[(-)] TJ
+ET
+BT
+1 0 0 1 254.45 668.98 Tm
+[(r)-3(ev)9(i)-4(v)11(al)-5( st)4(y)11(l)-4(e a)-2(par)5(t)-4(m)17(ent)-5( bu)11(i)-4(l)-4(d)11(i)-4(ng)11( des)-3(i)6(g)11(ned by)9( Schw)5(ar)-5(t)-4(z)9( &)6( G)5(r)-3(oss)-4( )11(and )] TJ
+ET
+BT
+1 0 0 1 54 656.38 Tm
+[(cons)-3(t)6(r)-3(uc)9(t)-4(ed)9( i)-4(n 1)11(924)] TJ
+ET
+BT
+1 0 0 1 140.9 656.38 Tm
+[(-)] TJ
+ET
+BT
+1 0 0 1 144.38 656.38 Tm
+[(25.)] TJ
+ET
+BT
+1 0 0 1 158.18 656.38 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 643.66 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 643.66 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 643.66 Tm
+[(t)-4(he)9( or)7(i)-4(g)11(i)-4(nal)-5( )11(hi)6(st)-6(or)7(i)-4(c w)14(i)-4(ndow)5(s )9(pr)-3(e)9(se)-3(n)11(t)-4(ed )9(a)9(s 6 ov)9(er)-5( 6)11(;)-4( al)5(l)-4( o)11(f)-3( t)-4(h)11(e o)9(r)-3(i)-4(g)11(i)-4(na)9(l)-4( w)5(i)-4(ndow)15(s ha)-3(v)11(e be)-2(e)9(n r)-3(e)9(pl)-4(a)9(c)9(ed.)] TJ
+ET
+BT
+1 0 0 1 551.4 643.66 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 631.06 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 631.06 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 631.06 Tm
+[(a 2004)9( Ma)7(st)4(er)5( Pla)-4(n )11(f)-3(or)-3( )11(t)-4(he )9(b)] TJ
+ET
+BT
+1 0 0 1 238.37 631.06 Tm
+[(ui)6(l)-4(d)11(i)-4(ng)11( r)-3(equ)9(i)-4(r)7(ed e)-2(i)6(t)-4(he)9(r)-3( dou)11(bl)-4(e)9( hung)11( al)-5(um)17(i)-4(num)17( w)5(i)-4(ndow)5(s or)-5( )11(doub)11(l)-4(e h)9(ung)11( )] TJ
+ET
+BT
+1 0 0 1 54 618.34 Tm
+[(al)-5(um)17(i)-4(num)17( cl)-5(ad wind)9(ow)5(s [)5(al)5(um)17(i)-4(nu)-10(m)17( on t)-4(he ou)9(t)-4(s)9(i)-4(de w)14(i)-4(t)6(h w)5(ood on )11(t)-4(he )9(i)-4(ns)9(i)-4(de w)14(i)-4(t)-4(h)11(i)-4(n)11( t)-4(he a)8(par)5(t)-4(m)17(ent)-5(])7(;)-4( sh)9(ar)-5(eh)9(ol)-4(d)11(e)9(r)-3(s )] TJ
+ET
+BT
+1 0 0 1 54 605.74 Tm
+[(had t)-5(h)11(e op)9(t)-4(i)-4(o)11(n of)-3( u)11(si)-6(ng)11( m)17(unt)-4(i)-4(n)11(s a)7(t)-4(t)-4(a)9(che)-2(d)11( t)-4(o )11(t)-4(he g)9(l)-4(az)8(i)-4(n)11(g)11( t)-4(o r)-3(ec)8(r)-3(ea)8(t)-4(e )9(t)-4(he 6 )9(ov)11(er)-5( 6 )] TJ
+ET
+BT
+1 0 0 1 402.46 605.74 Tm
+[(o)11(r)7(i)-4(g)11(i)-4(nal)-5( w)15(i)-4(ndow)5( \()7(not)-4( )11(a t)5(r)-3(ue )] TJ
+ET
+BT
+1 0 0 1 54 593.14 Tm
+[(di)-4(v)11(i)-4(ded )9(l)-4(i)-4(g)11(ht)-4(\))7(.)] TJ
+ET
+BT
+1 0 0 1 116.3 593.14 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 580.42 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 580.42 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 580.42 Tm
+[(app)9(l)-4(i)-4(c)9(ant)5( now)15( pr)-3(opo)11(se)-3(s )9(a m)15(as)-3(t)-4(er)-5( )11(pl)-4(a)9(n t)-4(h)11(at)5( w)5(oul)-4(d r)7(ei)-5(n)11(t)-4(r)7(oduc)9(e 6 ov)9(er)-5( 6)11( w)5(i)-4(ndow)5(s )9(f)-3(or)-3( )11(t)-4(he )9(f)-3(i)6(r)-3(s)9(t)-4( t)-4(h)11(r)-3(e)9(e )] TJ
+ET
+BT
+1 0 0 1 54 567.82 Tm
+[(f)-3(l)-4(oo)11(r)-3(s o)9(f)-3( t)6(he Pa)9(r)-3(k)11( A)5(v)11(enue)-2( el)-5(ev)9(at)-5(i)6(on on)11(l)-4(y)11(;)-4( al)5(l)-4( o)11(t)-4(he)9(r)-3( w)5(i)-4(n)11(dow)5(s would )9(be on)9(e ov)9(er)-5( on)11(e doub)9(l)-4(e hung)9( w)5(i)-4(nd)11(ow)5(s. [)5(The)] TJ
+ET
+BT
+1 0 0 1 547.08 567.82 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 54 555.1 Tm
+[(m)17(unt)-4(i)-4(ns would)9( be a)8(t)-4(t)6(ac)-2(h)11(ed )9(t)-4(o t)-4(h)11(e g)9(l)-4(az)8(i)-4(ng)11( and no)9(t)-4(, pr)7(es)7(ent)-5( a)9(s a)-3( )11(t)-4(r)-3(u)11(e di)-5(v)11(i)-4(d)11(ed l)5(i)-4(g)11(ht)-4(.])] TJ
+ET
+BT
+1 0 0 1 412.18 555.1 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 542.5 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 542.5 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 542.5 Tm
+[(t)-4(he)9( w)5(i)-4(ndow)5(s)9( )11(w)5(oul)-4(d be )9(al)-5(um)17(i)-4(num)17( or)-3( al)5(u)11(m)17(i)-4(nu)-10(m)17( cl)-5(ad \()-5(w)5(he)9(r)-3(e )9(t)-4(he )9(sha)7(r)7(ehol)-5(d)11(er)-5( h)11(as)-3( a wo)14(od i)6(nt)-4(e)9(r)-3(i)6(or)7( )] TJ
+ET
+BT
+1 0 0 1 54 529.75 Tm
+[(opt)-4(i)6(on\))-3( )11(and wou)14(l)-4(d hav)9(e a)-2( b)11(r)-3(onz)9(e c)-2(o)11(l)-4(or)-3(e)9(d f)7(i)-4(ni)6(sh.)] TJ
+ET
+BT
+1 0 0 1 264.89 529.75 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 517.15 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 517.15 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 517.15 Tm
+[(a one)8( ov)11(er)-5( on)11(e do)] TJ
+ET
+BT
+1 0 0 1 191.33 517.15 Tm
+[(ub)11(l)-4(e hung)9( w)5(i)-4(nd)11(ow)5( i)-4(s )9(a)9(n opt)6(i)-4(on )11(f)-3(or)-3( 1)11(111 Pa)11(r)-3(k)11( A)5(v)11(e)-12(nue;)-5( h)11(ow)5(ev)9(er)-5(, t)-4(h)11(e o)9(r)-3(i)-4(g)11(i)-4(na)9(l)-4( )] TJ
+ET
+BT
+1 0 0 1 54 504.55 Tm
+[(hi)-4(s)9(t)-4(or)7(i)-4(c Sc)9(hw)5(ar)5(t)-4(z)9( and Gro)10(s)9(s window w)7(a)9(s a)-3( 6 ov)11(er)-5( )11(6 w)5(ooden wi)9(ndow)5( w)5(i)6(t)-4(h w)5(oode)9(n m)17(unt)-4(i)-4(ns d)9(i)-4(v)11(i)-4(di)-4(ng)11( t)-4(he g)9(l)-4(az)18(i)-4(ng)11(.)] TJ
+ET
+BT
+1 0 0 1 549.72 504.55 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 491.83 Tm
+[(WH)-4(E)4(R)5(E)4(A)5(S)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 110.3 491.83 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 113.06 491.83 Tm
+[(t)-4(he)9( Ma)7(st)-6(e)9(r)-3( P)13(l)-4(a)9(n as)-3( p)11(r)-3(es)7(ent)5(ed i)5(s ou)9(t)-4( of)-3( )11(con)9(t)6(ext)-5( a)9(nd i)-4(n)11(app)9(r)-3(opr)7(i)-4(a)9(t)-4(e wi)9(t)] TJ
+ET
+BT
+1 0 0 1 409.78 491.83 Tm
+[(h)11(i)6(n t)-4(he h)9(al)5(i)-4(t)6(osi)4(s d)9(i)-4(st)4(r)-3(i)6(ct)-5(.)] TJ
+ET
+BT
+1 0 0 1 515.4 491.83 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 479.23 Tm
+[(T)4(H)-4(E)4(R)5(E)4(FORE)6( B)-6(E)4( )11(IT R)6(E)4(SOLV)6(E)4(D)] TJ
+ET
+BT
+/F3 11.04 Tf
+1 0 0 1 218.21 479.23 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 220.97 479.23 Tm
+[(t)-4(ha)9(t)-4( t)-4(h)11(i)-4(s )9(app)9(l)-4(i)-4(c)9(at)5(i)-4(on i)6(s d)9(i)-4(sa)-3(p)11(pr)-3(ov)11(ed a)8(s pr)5(es)-3(e)9(nt)-4(ed.)] TJ
+ET
+BT
+1 0 0 1 434.02 479.23 Tm
+[( )] TJ
+ET
+BT
+/F4 11.04 Tf
+1 0 0 1 54 466.27 Tm
+[(Manhat)9(t)-3(an C)6(o)11(m)-3(m)-3(un)14(i)-4(t)-3(y)11( B)4(oard 8 adop)14(t)-3(ed )11(t)-3(hi)8(s r)-3(e)9(co)9(m)-3(m)7(endat)9(i)-4(on )13(w)-5(hi)8(ch )11(w)-5(as u)10(nan)3(i)-4(m)7(ousl)6(y app)3(rov)9(ed.)] TJ
+ET
+BT
+1 0 0 1 513.48 466.27 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 5>> BDC BT
+/F3 11.04 Tf
+1 0 0 1 54 453.91 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 6>> BDC BT
+/F1 12 Tf
+1 0 0 1 54 440.23 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 7>> BDC BT
+1 0 0 1 54 426.43 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 8>> BDC BT
+1 0 0 1 54 412.63 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 9>> BDC BT
+1 0 0 1 54 398.83 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 10>> BDC BT
+1 0 0 1 54 385.03 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 11>> BDC BT
+1 0 0 1 54 371.21 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 12>> BDC BT
+1 0 0 1 54 357.41 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 13>> BDC BT
+1 0 0 1 54 343.61 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 14>> BDC BT
+1 0 0 1 54 329.81 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 15>> BDC BT
+/F3 11.04 Tf
+1 0 0 1 54 317.09 Tm
+[(T)-8(he)9( m)17(ee)-2(t)-4(i)-4(ng)11( w)5(as)-3( ad)9(j)-4(ou)11(r)-3(ned)9( at)-5( )] TJ
+ET
+BT
+1 0 0 1 189.53 317.09 Tm
+[(8)11(:)-4(43)] TJ
+ET
+BT
+1 0 0 1 209.09 317.09 Tm
+[(P)13(M.)] TJ
+ET
+BT
+/F1 12 Tf
+1 0 0 1 227.57 317.09 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 16>> BDC BT
+1 0 0 1 306.07 303.29 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 17>> BDC BT
+1 0 0 1 306.07 289.49 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 18>> BDC BT
+1 0 0 1 306.07 275.69 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 19>> BDC BT
+/F4 11.04 Tf
+1 0 0 1 306.07 262.73 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 20>> BDC BT
+1 0 0 1 306.07 250.13 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 21>> BDC BT
+1 0 0 1 306.07 237.53 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 22>> BDC BT
+1 0 0 1 306.07 224.81 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 23>> BDC BT
+1 0 0 1 306.07 212.21 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 24>> BDC BT
+1 0 0 1 306.07 199.46 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 25>> BDC BT
+1 0 0 1 306.07 186.86 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 26>> BDC BT
+1 0 0 1 306.07 174.14 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 27>> BDC BT
+1 0 0 1 306.07 161.54 Tm
+[( )] TJ
+ET
+ EMC  /P <</MCID 28>> BDC BT
+1 0 0 1 240.17 148.94 Tm
+[(Jam)-3(e)9(s)] TJ
+ET
+BT
+1 0 0 1 269.57 148.94 Tm
+[( )] TJ
+ET
+BT
+1 0 0 1 272.33 148.94 Tm
+[(G)6(. C)5(l)-4(yne)11(s)] TJ
+ET
+BT
+1 0 0 1 318.19 148.94 Tm
+[(, C)5(hai)8(r)] TJ
+ET
+BT
+1 0 0 1 351.19 148.94 Tm
+[(m)7(an)] TJ
+ET
+BT
+1 0 0 1 371.95 148.94 Tm
+[( )] TJ
+ET
+ EMC 
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Length 1768
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.168627 0.423529 0.690196 rg
+/gRLs0 gs
+0.105882 0.301961 0.537255 RG
+/gRLs1 gs
+1.5 w
+n
+49.09936 474.8454 m
+560.8914 474.8454 l
+563.1026 474.8454 564.8914 476.6342 564.8914 478.8454 c
+564.8914 703.9617 l
+564.8914 706.1729 563.1026 707.9617 560.8914 707.9617 c
+49.09936 707.9617 l
+46.88816 707.9617 45.09936 706.1729 45.09936 703.9617 c
+45.09936 478.8454 l
+45.09936 476.6342 46.88816 474.8454 49.09936 474.8454 c
+h
+B*
+Q
+q
+0.105882 0.301961 0.537255 rg
+0.105882 0.301961 0.537255 RG
+0.5 w
+n
+533.7694 702.2117 m
+558.3914 702.2117 l
+559.7734 702.2117 560.8914 703.3297 560.8914 704.7117 c
+560.8914 711.2117 l
+560.8914 712.5937 559.7734 713.7117 558.3914 713.7117 c
+533.7694 713.7117 l
+532.3874 713.7117 531.2694 712.5937 531.2694 711.2117 c
+531.2694 704.7117 l
+531.2694 703.3297 532.3874 702.2117 533.7694 702.2117 c
+h
+B*
+1 1 1 rg
+BT
+/F2 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 535.7694 705.2117 Tm
+(R4306) Tj
+T*
+ET
+Q
+1 1 1 rg
+0.168627 0.298039 0.494118 RG
+0.85 w
+n
+481 764.5 m
+586.8 764.5 l
+588.4584 764.5 589.8 765.8416 589.8 767.5 c
+589.8 779 l
+589.8 780.6584 588.4584 782 586.8 782 c
+481 782 l
+479.3416 782 478 780.6584 478 779 c
+478 767.5 l
+478 765.8416 479.3416 764.5 481 764.5 c
+h
+B*
+0.105882 0.211765 0.364706 rg
+BT
+/F2 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 485.0165 770.4 Tm
+(CB8M Resolution R4306) Tj
+T*
+ET
+0.972549 0.980392 0.988235 rg
+0.796078 0.835294 0.882353 RG
+0.5 w
+n
+24.5 12 m
+231.5 12 l
+232.882 12 234 13.118 234 14.5 c
+234 24.5 l
+234 25.882 232.882 27 231.5 27 c
+24.5 27 l
+23.118 27 22 25.882 22 24.5 c
+22 14.5 l
+22 13.118 23.118 12 24.5 12 c
+h
+B*
+0.2 0.254902 0.333333 rg
+BT
+/F3-0 7.5 Tf
+9 TL
+ET
+BT
+1 0 0 1 29.00375 16.95 Tm
+(Excerpt from Full Board Resolutions JUN 2016 \050p\056 10 of 10\051) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000562 00000 n 
+0000000732 00000 n 
+0000000971 00000 n 
+0000001236 00000 n 
+0000001426 00000 n 
+0000001684 00000 n 
+0000002255 00000 n 
+0000002442 00000 n 
+0000002696 00000 n 
+0000003274 00000 n 
+0000003468 00000 n 
+0000003733 00000 n 
+0000003997 00000 n 
+0000004031 00000 n 
+0000004139 00000 n 
+0000004252 00000 n 
+0000004368 00000 n 
+0000015251 00000 n 
+trailer
+<<
+/Size 23
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+17072
+%%EOF
